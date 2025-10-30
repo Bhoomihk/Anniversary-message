@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ಹ್ಯಾಪ್ಪಿ ಆನಿವರ್ಸರಿ ಅಪ್ಪಾಜ್ಜಿ & ಅಮ್ಮ 💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #2e373e;
+      color: #f7c73b;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      padding: 20px;
+      line-height: 1.4;
+    }
+
+    /* Floating hearts animation */
+    .heart {
+      position: fixed;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      transform: rotate(45deg);
+      animation: float 6s ease-in infinite;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    @keyframes float {
+      0% { bottom: -10%; opacity: 1; }
+      100% { bottom: 110%; opacity: 0; transform: translateX(50px) rotate(45deg); }
+    }
+
+    /* Slideshow styling */
+    .slideshow {
+      position: relative;
+      width: 90%;
+      max-width: 500px;
+      margin: 20px auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(247,199,59,0.4);
+      z-index: 1;
+    }
+
+    .slides img {
+      width: 100%;
+      display: none;
+    }
+
+    .slides img.active {
+      display: block;
+      animation: fade 2s ease-in-out;
+    }
+
+    @keyframes fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Message styling */
+    .message {
+      font-size: 24px;
+      line-height: 1.4;
+      margin: 20px;
+      color: #fff;
+      z-index: 1;
+      position: relative;
+    }
+
+    .message p {
+      margin: 10px 0;
+      animation: appear 2s ease-in-out;
+    }
+
+    @keyframes appear {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Footer text */
+    footer {
+      margin-top: 30px;
+      font-size: 16px;
+      color: #fff;
+      opacity: 0.8;
+      margin-bottom: 40px;
+    }
+
+    /* Music button */
+    #playBtn {
+      background: #f7c73b;
+      border: none;
+      color: #2e373e;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      display: none;
+      margin-top: 10px;
+      z-index: 10;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating hearts background -->
+  <script>
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 4 + Math.random() * 2 + 's';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 300);
+  </script>
+
+  <!-- Background Music -->
+  <audio id="bg-music" autoplay loop>
+    <source src="Song.mp3" type="audio/mp3">
+  </audio>
+
+  <button id="playBtn">🎵 Play Music</button>
+
+  <h1>💞 ಹ್ಯಾಪ್ಪಿ ಆನಿವರ್ಸರಿ ಅಪ್ಪಾಜ್ಜಿ & ಅಮ್ಮ 💞</h1>
+
+  <!-- Slideshow -->
+  <div class="slideshow">
+    <div class="slides">
+      <img src="photo2.jpg" class="active" alt="Photo 1">
+      <img src="photo3.jpg" alt="Photo 2">
+    </div>
+  </div>
+
+  <!-- Messages -->
+  <div class="message">
+    <p>🎉💞 ಅಪ್ಪಾಜ್ಜಿ, ಅಮ್ಮಗೆ ಸ್ಪೆಷಲ್ ಆನಿವರ್ಸರಿ ಮೆಸೇಜ್ 💞🎉</p>
+    <p>😍 ಹ್ಯಾಪ್ಪಿ ಆನಿವರ್ಸರಿ ನನ್ನ ಸೂಪರ್ ಜೋಡಿ — ಅಪ್ಪಾಜ್ಜಿ & ಅಮ್ಮಗೆ! 💐</p>
+    <p>ಪ್ರೀತಿ ಮಾಡ್ತಾ, ಜಗಳ ಮಾಡ್ತಾ, ಒಬ್ಬರನ್ನೊಬ್ಬರು ದೂರುತ್ತಾ — ಆದರೂ ಒಬ್ಬರನ್ನೊಬ್ಬರು ಬಿಟ್ಟು ಇರೋಕಾಗಲ್ಲ 😉💖</p>
+    <p>ನಿಮ್ಮಿಬ್ಬರ ಪ್ರೀತಿ ಅಂದ್ರೆ ಒಬ್ಬರು ಹಾಟ್ ಕಾಫಿ ☕ ಇನ್ನೊಬ್ಬರು ಬಿಸ್ಕಟ್ನಂತೆ 🍪 — ಒಂದಿಲ್ಲದೆ ಇನ್ನೊಬ್ಬರ ಲೈಫ್ ಬೋರ್ ಆಗ್ತದೆ 😜</p>
+    <p>Keep fighting, keep complaining, and keep loving each other always! 💕</p>
+    <p>ಲವ್ ಯು ಲೋಡ್ಸ್ ಅಪ್ಪಾಜ್ಜಿ ಅಮ್ಮ 😘💫</p>
+    <p>ನಿಮ್ಮ ಮಗಳಿಂದ ಒಂದು ದೊಡ್ಡ ಹಗ್ಗು 🤗💫</p>
+    <p>ಹ್ಯಾಪ್ಪಿ ಆನಿವರ್ಸರಿ ನನ್ನ ರಿಯಲ್ ಲೈಫ್ ಹೀರೋ & ಹೀರೋಯಿನ್‌ಗೆ 💐💫</p>
+  </div>
+
+  <footer>— ಪ್ರೀತಿಯಿಂದ ನಿಮ್ಮ ಮಗಳು 💛</footer>
+
+  <!-- Slideshow Script -->
+  <script>
+    const slides = document.querySelectorAll('.slides img');
+    let index = 0;
+    setInterval(() => {
+      slides[index].classList.remove('active');
+      index = (index + 1) % slides.length;
+      slides[index].classList.add('active');
+    }, 3000);
+  </script>
+
+  <!-- Music Button Script -->
+  <script>
+    const audio = document.getElementById("bg-music");
+    const btn = document.getElementById("playBtn");
+
+    audio.play().catch(() => {
+      btn.style.display = "inline-block"; // show button if autoplay blocked
+    });
+
+    btn.addEventListener("click", () => {
+      audio.play();
+      btn.style.display = "none";
+    });
+  </script>
+
+</body>
+</html>
